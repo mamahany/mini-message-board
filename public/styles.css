@@ -1,0 +1,177 @@
+/* Main */
+#chat{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 20px auto;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    position: relative;
+}
+
+/* Message body */
+.msg {
+    align-self: flex-end;
+    background-color: #0b93f6;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 18px;
+    border-bottom-right-radius: 4px;
+    max-width: 70%;
+    word-wrap: break-word;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.msg h2 {
+    font-size: 15px;
+    font-weight: normal;
+    margin: 0 0 4px;
+}
+
+.msg p {
+    font-size: 13px;
+    margin: 0;
+}
+.msg span {
+    display: block;
+    margin-top: 4px;
+    font-size: 11px;
+    opacity: 0.7;
+    text-align: right;
+}
+
+/* Open button */
+.msg a {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 4px 10px;
+    font-size: 13px;
+    text-decoration: none;
+    color: #0b93f6;
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid #0b93f6;
+    transition: background-color 0.2s, color 0.2s;
+}
+  
+.msg a:hover {
+    background-color: #0b93f6;
+    color: white;
+}
+
+/* New message button */
+.new-message-btn {
+    position: absolute;
+    bottom: -70px;
+    right: 0;
+    background-color: #0b93f6;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    transition: background-color 0.2s;
+  }
+  
+.new-message-btn:hover {
+    background-color: #0077e6;
+}
+
+
+/* Add message form */
+form {
+    max-width: 400px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+  
+form h1 {
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    color: #111;
+    margin-bottom: 10px;
+}
+  
+form label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    color: #555;
+    gap: 6px;
+}
+  
+form input[type="text"] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 18px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+  
+form input[type="text"]:focus {
+    border-color: #0b93f6;
+    box-shadow: 0 0 4px rgba(11, 147, 246, 0.5);
+}
+  
+form button {
+    align-self: flex-end;
+    background-color: #0b93f6;
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 18px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+  
+form button:hover {
+    background-color: #0077e6;
+}
+  
+/* Message details */
+section.message-details {
+    max-width: 400px;
+    margin: 60px auto;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+  
+section.message-details h1 {
+    font-size: 18px;
+    font-weight: normal;
+    background-color: #0b93f6;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 18px;
+    border-bottom-right-radius: 4px;
+    display: inline-block;
+    max-width: 100%;
+    word-wrap: break-word;
+}
+  
+section.message-details p {
+    margin-top: 16px;
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+  
+section.message-details span {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    color: #777;
+}
+  

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles.css">
+    <title><%= title %></title>
+</head>
+<body>
+    <main id="chat">
+        <%messages.forEach((message, index)=>{%>
+            <div class="msg">
+                <h2><%= message.text %></h2>
+                <p><%= message.user%></p>
+                <span><%= message.added %></span>
+                <a href="/<%= index %>">open</a>
+            </div>
+       <% })%>
+       <a class="new-message-btn" href="new">New message</a>
+    </main>
+</body>
+</html>
